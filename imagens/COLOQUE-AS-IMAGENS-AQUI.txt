@@ -1,0 +1,1 @@
+Coloque nesta pasta as imagens do site usando os nomes listados em ../LEIA-ME.txt.

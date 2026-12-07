@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lora:wght@400;500&display=swap');
+
+/* 1. Configurações gerais da página */
+body {
+  margin: 0;
+  background-color: #eee6d6;
+  color: #211f1b;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* 2. Cabeçalho e menu */
+.site-header {
+  padding: 20px 6%;
+  border-bottom: 1px solid #b9ad98;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  color: #211f1b;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: normal;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+nav a {
+  color: #49443c;
+  margin-left: 18px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover,
+nav a.active {
+  color: #7c3029;
+  text-decoration: underline;
+}
+
+/* 3. Títulos e pequenos rótulos */
+h1,
+h2 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: normal;
+  line-height: 1.05;
+}
+
+h1 {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  color: #c8877d;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* 4. Página inicial */
+.home-page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 6%;
+  background-color: #1b1917;
+  color: #fff;
+}
+
+.home-intro {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-photo {
+  width: 55%;
+  margin: 0;
+}
+
+.hero-photo img {
+  height: 520px;
+  border: 7px solid #e7dece;
+}
+
+.intro-copy {
+  max-width: 480px;
+}
+
+/* 5. Conteúdo das páginas internas */
+.page-shell {
+  max-width: 1050px;
+  margin: auto;
+  padding: 55px 6%;
+  background-color: #1b1917;
+  color: #fff;
+}
+
+.page-heading {
+  margin-bottom: 45px;
+}
+
+.lead {
+  max-width: 650px;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 24px;
+  color: #e7dece;
+}
+
+.prose {
+  font-size: 18px;
+}
+
+.prose p {
+  max-width: 760px;
+  margin-bottom: 22px;
+}
+
+.legacy-copy {
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+/* Fotos ao lado dos trechos correspondentes da biografia */
+.bio-part {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.bio-part .prose {
+  flex: 1;
+}
+
+.bio-part figure {
+  width: 280px;
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.bio-part img {
+  height: 300px;
+}
+
+/* 6. Fotos e filmografia */
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.comparison-grid figure {
+  margin: 0;
+}
+
+figcaption {
+  color: #ded5c6;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.film-list {
+  border-top: 1px solid #111;
+}
+
+.film-entry {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 25px 0;
+  border-bottom: 1px solid #777168;
+}
+
+.film-entry img {
+  width: 230px;
+  height: 250px;
+  object-fit: contain;
+  background-color: #393530;
+}
+
+.dodeskaden-entry img {
+  height: 350px;
+}
+
+.film-entry h2 {
+  margin-top: 5px;
+}
+
+.film-fact {
+  border-top: 1px solid #777168;
+  padding-top: 10px;
+  color: #e7dece;
+  font-size: 15px;
+}
+
+.comparison-grid {
+  margin-top: 25px;
+}
+
+.comparison-grid img {
+  height: 260px;
+}
+
+.comparison-pair {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 6px;
+}
+
+.comparison-pair img {
+  width: 50%;
+  height: 260px;
+  object-fit: contain;
+}
+
+.ran-comparison {
+  grid-column: 1 / -1;
+}
+
+.wide-figure img {
+  max-height: 500px;
+  object-fit: contain;
+  background-color: #111;
+}
+
+/* 7. Blocos de estilo visual e referências */
+.style-section {
+  padding: 25px 0 45px;
+  margin-bottom: 35px;
+  border-bottom: 1px solid #777168;
+}
+
+.ma-section {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.references {
+  border-top: 1px solid #777168;
+  margin-top: 60px;
+  padding-top: 20px;
+}
+
+.references h2 {
+  font-size: 30px;
+}
+
+/* Fotos distribuídas pelo texto de influências e legado */
+.legacy-start {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 35px;
+}
+
+.legacy-start .prose {
+  flex: 1;
+}
+
+.legacy-photo {
+  margin: 35px auto;
+}
+
+.legacy-photo img {
+  height: auto;
+  object-fit: contain;
+}
+
+.side-photo {
+  width: 240px;
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.middle-photo {
+  width: 70%;
+  max-width: 620px;
+}
+
+.final-photo {
+  width: 70%;
+  max-width: 620px;
+}
+
+/* 8. Rodapé simples, sem links de navegação */
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 6%;
+  border-top: 1px solid #b9ad98;
+  color: #49443c;
+  font-size: 13px;
+}
+
+
+/* Imagem do caractere Ma */
+.ma-symbol img {
+  width: 240px;
+  height: 240px;
+  object-fit: contain;
+  background-color: white;
+}
